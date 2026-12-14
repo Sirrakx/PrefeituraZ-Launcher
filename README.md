@@ -1,26 +1,28 @@
 # Prefeitura Z Launcher
 
-Launchers oficiais da comunidade Prefeitura Z para Windows e Project Zomboid B42.22.
+Launchers oficiais da comunidade Prefeitura Z para Windows e Project Zomboid B42.23.0.
 
-A 0.4.33 integra o perfil PZ_Optimization para a B42.22.2 e aplica o ajuste de sombras automaticamente em AMD/Radeon. NVIDIA e Intel mantêm o método oficial dessa etapa. PZO continua disponível como alternativa; a troca remove o otimizador anterior com backup. Cada edição consulta seu canal incorporado no EXE. Não é necessário manter PrefeituraZ-Updates.json ao lado dele; arquivos externos antigos são ignorados. A versão também recupera registros de texturas desatualizados com backup e reversão e corrige a identificação da versão no diagnóstico. Clientes antigos que não consultam o canal precisam substituir o EXE uma vez.
+A versão **0.4.34** atualiza Jogador, Admin e Controle para a B42.23.0, com PZ_Optimization 6d60a4c1, Horse e integração de controle. **Better Car Physics e Tempo estão temporariamente desativados.** Confira o perfil em Ajustes antes de jogar. Consulte as [notas de compatibilidade e testes](NOTAS-RELEASE-0.4.34.md).
 
 A opção **Usar Steam Relay**, em **Conta e áudio**, é opcional e começa desmarcada. A escolha é salva automaticamente. Use o modo direto normalmente e ative o Relay quando precisar desse caminho de conexão.
 
 ## Downloads
 
-- [Launcher para jogadores](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.33-b42-2.1.8/PrefeituraZ-Launcher.exe)
-- [Launcher Admin](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.33-b42-2.1.8/PrefeituraZ-Admin.exe)
-- [Launcher Controle](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.33-b42-2.1.8/PrefeituraZ-Controle.exe)
-- [ZIP Windows 0.4.33 com as três edições](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.33-b42-2.1.8/PrefeituraZ-0.4.33-PZO-Windows.zip)
+- [Launcher para jogadores](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.34-b42-2.1.8/PrefeituraZ-Launcher.exe)
+- [Launcher Admin](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.34-b42-2.1.8/PrefeituraZ-Admin.exe)
+- [Launcher Controle](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.34-b42-2.1.8/PrefeituraZ-Controle.exe)
+- [ZIP Windows 0.4.34 com as três edições](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.34-b42-2.1.8/PrefeituraZ-0.4.34-B42.23.0-Windows.zip)
 - [Painel do dedicado 2.1.8 — ZIP](https://github.com/Sirrakx/PrefeituraZ-Launcher/releases/download/v0.4.16-b42-2.1.8/PrefeituraZ-Servidor-2.1.8-Windows.zip)
 
 Instale a geração com atualização automática uma vez, substituindo o executável antigo com o launcher fechado. Depois, mantenha o mesmo atalho: o launcher verifica o canal assinado ao abrir e antes de iniciar o jogo. Confere assinatura e SHA-256 e usa uma cópia interna temporária para recuperação.
 
-A versão 0.4.29 acompanha automaticamente o Lua oficial do Workshop e as releases estáveis oficiais do motor PZO ao preparar o jogo. Confere origem, tamanho, SHA-256 e a API da ponte, aplica o pacote com backup e preserva a memória escolhida. Há recuperação local quando a consulta ou instalação falha. Jogador/Admin incluem o endereço do canal assinado; o Controle mantém seu canal exclusivo. [Como atualizar, recuperação e limites](ATUALIZADOR-0.4.33.md).
+A versão 0.4.29 acompanha automaticamente o Lua oficial do Workshop e as releases estáveis oficiais do motor PZO ao preparar o jogo. Confere origem, tamanho, SHA-256 e a API da ponte, aplica o pacote com backup e preserva a memória escolhida. Há recuperação local quando a consulta ou instalação falha. Jogador/Admin incluem o endereço do canal assinado; o Controle mantém seu canal exclusivo. [Como atualizar, recuperação e limites](ATUALIZADOR-0.4.34.md).
 
 A edição Admin exige convite individual e conta autorizada; baixar esse executável não concede privilégios no servidor.
 
 O painel reconhece projectzomboid.jar na raiz ou em java e preserva o valor existente de DoLuaChecksum. Atualizações do painel exigem dedicado e auxiliares parados. Para instalar o painel, use o ZIP completo.
+
+## Histórico de versões
 
 [Detalhes técnicos e publicação de próximas versões](GUIA-ATUALIZACAO.md).
 Versões 0.4.11 / 2.1.5: código ofuscado e ícone exclusivo do Admin, com testes de conta, atualização e administração. [Detalhes da proteção e medições](OFUSCACAO-0.4.11.md).
